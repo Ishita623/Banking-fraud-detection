@@ -1,0 +1,33 @@
+BANKING FRAUD DETECTION REPORT
+==================================================
+
+Transaction ID: T003
+Account ID: A102
+Amount: Rs75000.0
+Reason: Large Transaction
+--------------------------------------------------
+Transaction ID: T008
+Account ID: A104
+Amount: Rs90000.0
+Reason: Large Transaction
+--------------------------------------------------
+Transaction ID: T004
+Account ID: A103
+Amount: Rs15000.0
+Reason: Frequent Transactions
+--------------------------------------------------
+Transaction ID: T005
+Account ID: A103
+Amount: Rs18000.0
+Reason: Frequent Transactions
+--------------------------------------------------
+Transaction ID: T006
+Account ID: A103
+Amount: Rs22000.0
+Reason: Frequent Transactions
+--------------------------------------------------
+Transaction ID: T007
+Account ID: A103
+Amount: Rs12000.0
+Reason: Frequent Transactions
+--------------------------------------------------
