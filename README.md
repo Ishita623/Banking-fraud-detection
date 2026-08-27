@@ -1,1 +1,6 @@
 # Banking-fraud-detection
+Based on your GitHub project, the Banking Fraud Detection System is built with Python and Streamlit. It uses transaction data stored in a CSV file and provides a dashboard for monitoring banking activity, including total transactions, total transaction amount, suspicious transactions, and total accounts. The application also categorizes transactions by status, transaction type, and location.
+
+The system allows users to search and filter transactions by Transaction ID, Account ID, and transaction status, making it easier to identify and review suspicious activities. It also includes separate sections for Fraud Alerts, Customer Analysis, and adding new transactions, providing an interactive interface for monitoring and managing banking transactions.
+
+Developed using Python, Object-Oriented Programming (OOP), CSV, and Streamlit, the project demonstrates practical skills in data handling, transaction analysis, fraud identification, application development, and interactive data visualization. It provides hands-on experience in building a simple banking analytics system that can help identify potentially suspicious transactions and present financial information in an easy-to-understand dashboard.
